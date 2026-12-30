@@ -20,21 +20,17 @@ I build production-ready software and AI systems focused on **Generative AI, Age
 <a href="mailto:shaikhrayyanofficial@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/genaidev/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
-<a href="https://github.com/RayyanStudiosTM">
+<a href="https://github.com/shaikhrayyandev">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/RayyanStudiosTM">
+<img src="https://img.shields.io/badge/Rayyan_Studios-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
 
----
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 ---
 
 ## About Me
@@ -255,13 +251,8 @@ Led a developer community of **1,700+ students** at MIT.
 # GitHub Statistics
 
 <p align="center">
-
-<img height="180"
-src="https://github-readme-stats.vercel.app/api?username=RayyanStudiosTM&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-
-<img height="180"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayyanStudiosTM&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shaikhrayyandev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikhrayyandev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 ---
@@ -269,9 +260,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayyanStudio
 # GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=RayyanStudiosTM&theme=tokyonight&hide_border=true" />
-
+  <img src="https://streak-stats.demolab.com?user=shaikhrayyandev&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -279,9 +268,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayyanStudio
 # GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=RayyanStudiosTM&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-
+  <img src="https://github-profile-trophy.vercel.app/?username=shaikhrayyandev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
 </p>
 
 ---
@@ -289,9 +276,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayyanStudio
 # Contribution Activity
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RayyanStudiosTM&theme=tokyo-night&hide_border=true" />
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaikhrayyandev&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
@@ -299,22 +284,19 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayyanStudio
 # Contribution Snake
 
 <p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/shaikhrayyandev/shaikhrayyandev/output/github-contribution-grid-snake-dark.svg">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/RayyanStudiosTM/RayyanStudiosTM/output/github-contribution-grid-snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/shaikhrayyandev/shaikhrayyandev/output/github-contribution-grid-snake.svg">
 
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/RayyanStudiosTM/RayyanStudiosTM/output/github-contribution-grid-snake.svg">
-
-  <img
-    alt="GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/RayyanStudiosTM/RayyanStudiosTM/output/github-contribution-grid-snake.svg">
-
-</picture>
-
+    <img
+      alt="GitHub contribution snake animation"
+      src="https://raw.githubusercontent.com/shaikhrayyandev/shaikhrayyandev/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
 
 ---
@@ -353,27 +335,20 @@ Cloud & DevOps
 If you're working on **AI, backend systems, cloud infrastructure or interesting software products**, I'd be happy to connect and collaborate.
 
 <p align="center">
-
-<a href="mailto:shaikhrayyanofficial@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/genaidev/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
+  <a href="mailto:shaikhrayyanofficial@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/genaidev/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
 </p>
 
 <p align="center">
-
-<sub>Building systems. Solving problems. Shipping products.</sub>
-
+  <sub>Building systems. Solving problems. Shipping products.</sub>
 </p>
 
 ---
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=RayyanStudiosTM&label=Profile%20Views&color=0e75b6&style=flat">
-
+  <img src="https://komarev.com/ghpvc/?username=shaikhrayyandev&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
