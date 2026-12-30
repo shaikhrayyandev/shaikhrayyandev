@@ -26,9 +26,6 @@ I build production-ready software and AI systems focused on **Generative AI, Age
 <a href="https://github.com/shaikhrayyandev">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://github.com/RayyanStudiosTM">
-<img src="https://img.shields.io/badge/Rayyan_Studios-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 </p>
 
 ---
